@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=5c3d7fed86">
-<img src="portfolio.svg?v=1d2a1091b9" alt="Portfolio dashboard: 143 repositories, 129 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=db32d6d58c">
+<img src="portfolio.svg?v=303424ba9f" alt="Portfolio dashboard: 144 repositories, 130 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -270,6 +270,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [BRD](https://github.com/fabioc-aloha/BRD) 🤖 | Business Requirements Documentation tools and templates for enterprise software development and project management | Nov 6, 2026 |
 | 📂 [Extensions](https://github.com/fabioc-aloha/Extensions) | Productivity toolset for VS Code developers. Monorepo of 16 standalone extensions, 9 live on the Marketplace under publisher fabioc-aloha: Hook Studio, Workspace Watchdog, MCP App Starter, Knowledge Decay Tracker, AI Voice Reader, SecretGuard, Focus Timer, Markdown to Word, Brandfetch Logo Fetcher. More on the way. | Aug 24, 2026 |
 | 📂 [Investing](https://github.com/fabioc-aloha/Investing) 🤖 | Investment analysis and portfolio management tools with financial modeling and market research capabilities | Nov 6, 2026 |
+| 📂 [lumi-custom](https://github.com/fabioc-aloha/lumi-custom) | Custom Lumi firmware build for Fabio's 1.75C (mic fix) - ESP Web Tools installer | Nov 30, 2026 |
 | 🔒 [mac](https://github.com/fabioc-aloha/mac) 🤖 | Private master repo for together.correax.com — curates content published to fabioc-aloha/together (public template) and Azure SWA | Nov 6, 2026 |
 | 📂🪦 [maya](https://github.com/fabioc-aloha/maya) 🤖 | 🚀 Maya Python scripting tools and tutorials - Starship generators, 3D text creators, and automation scripts for Autodesk Maya | Dec 15, 2025 |
 | 📂 [Q-Weather-USA-Pro](https://github.com/fabioc-aloha/Q-Weather-USA-Pro) 🤖 | Modern US weather + severe-weather alerts applet for Das Keyboard Q. Click-to-open NWS forecast page. | Nov 6, 2026 |
