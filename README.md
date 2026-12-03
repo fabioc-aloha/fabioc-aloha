@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=7c546114a0">
-<img src="portfolio.svg?v=afc5ef77a6" alt="Portfolio dashboard: 144 repositories, 130 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=09c1b4ebad">
+<img src="portfolio.svg?v=e2c5ef8010" alt="Portfolio dashboard: 145 repositories, 131 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -286,6 +286,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 |------|-------------|---------|
 | 🔒 [Alex_Scout_Integration](https://github.com/fabioc-aloha/Alex_Scout_Integration) | Scout Evidence Library: curated local record of the 2026-08-26 Scout discovery and integration evidence. | Nov 6, 2026 |
 | 🔒 [books-correax](https://github.com/fabioc-aloha/books-correax) 🤖 | The Alex Finch Library catalog and companion resources for books.correax.com | Nov 6, 2026 |
+| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Custom Muse Gadget firmware for the Waveshare 1.75C: live voice, avatar sync, and feature work on the Muse Gadget SDK | Dec 2, 2026 |
 
 ### Creative & Personal
 
