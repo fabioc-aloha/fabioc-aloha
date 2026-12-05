@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=2642db0542">
-<img src="portfolio.svg?v=74a9204bc1" alt="Portfolio dashboard: 146 repositories, 132 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=51f1dbd8b0">
+<img src="portfolio.svg?v=df08aac55e" alt="Portfolio dashboard: 146 repositories, 132 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -297,6 +297,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [alex-editor](https://github.com/fabioc-aloha/alex-editor) 🤖 | HBR publication pipeline and Alex cognitive architecture workspace | Nov 6, 2026 |
 | 📂 [AlexCook](https://github.com/fabioc-aloha/AlexCook) 🤖 | The Alex Cookbook - An AI-generated family cookbook with 100+ recipes. IBS-friendly options, picky-eater approved, and yes, theres a whole chapter for the dogs. | Nov 6, 2026 |
 | 🔒 [amidar](https://github.com/fabioc-aloha/amidar) | Grid Runner: an original grid-capture arcade game in TypeScript and Canvas 2D (Vite), built as a pure static bundle. | Nov 6, 2026 |
+| 🔒 [brigade](https://github.com/fabioc-aloha/brigade) 🤖 | The Smart Brigade: a kitchen of gadget handoffs, where each gadget does the part it is best at and hands off to the next. Recipes, repertoires, and the evidence behind them. | Dec 5, 2026 |
 | 🔒 [circuit-breaker-handheld](https://github.com/fabioc-aloha/circuit-breaker-handheld) 🤖 | Boss-rush block stacker for handhelds. A Godot 4 port of the Circuit Breaker web game, built for the Anbernic RG Rotate. | Oct 31, 2026 |
 | 📂 [Comedy](https://github.com/fabioc-aloha/Comedy) 🤖 | Comedy writing and humor generation platform with AI-assisted joke creation, comedic timing analysis, and entertainment content development | Nov 6, 2026 |
 | 📂 [Creative](https://github.com/fabioc-aloha/Creative) 🤖 | Creative writing and content generation tools with AI-powered assistance for storytelling, ideation, and artistic expression | Nov 6, 2026 |
@@ -314,7 +315,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 |------|-------------|---------|
 | 🔒 [Alex_Finch_ACT](https://github.com/fabioc-aloha/Alex_Finch_ACT) | An outside agent's independent reading of the Alex ACT constellation, recorded as a review artifact. | Nov 6, 2026 |
 | 🔒 [AlexFleetPortfolio](https://github.com/fabioc-aloha/AlexFleetPortfolio) 🤖 | Build engine for Fabio's GitHub profile: a deterministic pipeline that fetches 150+ repositories, classifies them by their topics, clusters themes, and publishes a self-updating dashboard to a lean profile repo. No model in the loop. | Nov 11, 2026 |
-| 🔒 [brigade](https://github.com/fabioc-aloha/brigade) 🤖 | The Smart Brigade — professional multi-page site (successor to the kitchen.correax.com beta) | Dec 3, 2026 |
 | 🔒 [correax-azure-management](https://github.com/fabioc-aloha/correax-azure-management) 🤖 | CorreaX Azure asset and application repository management | Nov 6, 2026 |
 | 🔒 [CorreaX360](https://github.com/fabioc-aloha/CorreaX360) 🤖 | Independent adaptation of S360 patterns for a different Azure tenant/subscription | Nov 6, 2026 |
 | 🔒 [DBA710](https://github.com/fabioc-aloha/DBA710) 🤖 | DBA710 - Business Statistics and Research Methods | Nov 6, 2026 |
