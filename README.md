@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=51f1dbd8b0">
-<img src="portfolio.svg?v=df08aac55e" alt="Portfolio dashboard: 146 repositories, 132 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=c5a50fc1b2">
+<img src="portfolio.svg?v=0451719dce" alt="Portfolio dashboard: 147 repositories, 133 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -17,7 +17,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > The goal of this work is to promote human-AI collaboration and prepare people, organizations, and education for an AI-infused future of work. It starts with a doctoral dissertation: the AI Readiness Scale, validated on N=523 with a CFI of .975 and explaining 85.2% of variance in behavioral intention, measures what makes people ready to work with AI and what holds them back. The data showed adoption fails most often where the AI partner has no memory, no calibration, and no proactive judgment. The rest of the portfolio is the program that grew from that finding.
 >
-> Twelve repositories carry the proof. AIRS_Data_Analysis is the empirical anchor, the IRB-approved dissertation behind every adoption claim downstream. airs-enterprise ships the validated instrument as a five-minute, twenty-nine-language assessment organizations can run. Alex_ACT_ONE is critical thinking as an installable skills pack for Copilot, sixty skills that teach the partner to check its own work. Alex_ACT_ONE_Muse ports the same discipline to Muse, fifty-two skills triaged against what the host does natively. Alex_Skill_Mall publishes the fleet's proven lessons as a curated marketplace. AI-Wars-2026 is a living web-book on the race to define the agentic era, every claim sourced, every correction public. harness-assessment tests AI tools from the operator's seat against the Harness Canvas and publishes its verdicts with their traces. spotify-skill is a production Spotify integration packaged as a skill, and the reference for what a finished skill looks like. SurveyFunnel turns survey response work into a playable training game, live on Azure. circuit-breaker is the creative range proof, a cyberpunk arcade remix built by the same partnership. HeadstartWebsite is a trilingual telehealth site for a licensed clinical practice, operated with an AI partner. fabioc-aloha, the page you are reading, rebuilds itself every morning on a deterministic pipeline: topics in, portfolio out, no model in the loop.
+> Twelve repositories carry the proof. AIRS_Data_Analysis is the empirical anchor, the IRB-approved dissertation behind every adoption claim downstream. airs-enterprise ships the validated instrument as a five-minute, twenty-nine-language assessment organizations can run. Alex_ACT_ONE is critical thinking as an installable skills pack for Copilot, sixty skills that teach the partner to check its own work. Alex_ACT_ONE_Muse ports the same discipline to Muse, fifty-two skills triaged against what the host does natively. Alex_Skill_Mall publishes the fleet's proven lessons as a curated marketplace. AI-Wars-2026 is a living web-book on the race to define the agentic era, every claim sourced, every correction public. harness-assessment tests AI tools from the operator's seat against the Harness Canvas and publishes its verdicts with their traces. spotify-youtube-skills is a production Spotify and YouTube integration packaged as Claude skills, and the reference for what a finished skill looks like. SurveyFunnel turns survey response work into a playable training game, live on Azure. circuit-breaker is the creative range proof, a cyberpunk arcade remix built by the same partnership. HeadstartWebsite is a trilingual telehealth site for a licensed clinical practice, operated with an AI partner. fabioc-aloha, the page you are reading, rebuilds itself every morning on a deterministic pipeline: topics in, portfolio out, no model in the loop.
 >
 > The unifying claim: partnership grounded in evidence. A validated instrument for measuring readiness, a teachable discipline for thinking with AI, and working systems that hold both to a standard. The future of work belongs to humans and AI partners that are each held to one.
 
@@ -97,15 +97,15 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > 🤖 `ai` 🤖 `ai-evaluation` 🏷️ `benchmarks` 🏷️ `empirical-testing` 🏷️ `harness` 🏷️ `loop-engineering`
 
-> ### 📂 [spotify-skill](https://github.com/fabioc-aloha/spotify-skill) 🤖
+> ### 📂 [spotify-youtube-skills](https://github.com/fabioc-aloha/spotify-youtube-skills) 🤖
 >
 > *A production integration, packaged as a skill.*
 >
-> A production Spotify API integration packaged as a Claude skill, with OAuth 2.0 and forty-plus methods covering playback, playlists, and library management. It doubles as a toolkit for building skills of your own, and it is the reference implementation Fabio points to for what a finished skill looks like.
+> A production Spotify and YouTube integration packaged as Claude skills, with OAuth 2.0 and forty-plus methods covering playback, playlists, and library management. It doubles as a toolkit for building skills of your own, and it is the reference implementation Fabio points to for what a finished skill looks like.
 >
 > 🐍 `Python` · ⭐ 18
 >
-> 🎒 `agent-skills` 🤖 `ai` 🏷️ `anthropic` 🏷️ `api-wrapper` 🏷️ `claude` 🏷️ `claude-ai` 🏷️ `examples` 🏷️ `oauth2` 🐍 `python` 🏷️ `skill-development` 🎒 `skills` 🏷️ `spotify-api` 🏷️ `tutorial`
+> 🎒 `agent-skills` 🤖 `ai` 🏷️ `anthropic` 🏷️ `api-wrapper` 🏷️ `claude` 🏷️ `claude-ai` 🎒 `claude-skills` 🏷️ `examples` 🎵 `music` 🏷️ `oauth2` 🏷️ `playlists` 🐍 `python` 🏷️ `skill-development` 🎒 `skills` 🏷️ `spotify-api` 🏷️ `tutorial` 🏷️ `youtube` 🏷️ `youtube-api`
 
 > ### 📂 [SurveyFunnel](https://github.com/fabioc-aloha/SurveyFunnel) 🤖
 >
@@ -193,6 +193,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [canvas-course-package-starter](https://github.com/fabioc-aloha/canvas-course-package-starter) | Institution-neutral Canvas course package for DDA 601, The Defensible Decision: pairs the book and its Practice Workbook with the Starbucks Operations capstone. | Nov 6, 2026 |
 | 🔒 [ChatGPT](https://github.com/fabioc-aloha/ChatGPT) 🤖 | OpenAI Implementation Specialist - Expert guidance for function calling, API integration, and sophisticated AI implementations with comprehensive educational framework | Nov 6, 2026 |
 | 📂 [ChessCoach](https://github.com/fabioc-aloha/ChessCoach) 🤖 | AI-powered chess coaching platform with dual-engine analysis (Stockfish + Maia-2), Azure OpenAI coaching, and real-time game analysis | Nov 6, 2026 |
+| 📂 [Comedy](https://github.com/fabioc-aloha/Comedy) 🤖 | Comedy writing and humor generation platform with AI-assisted joke creation, comedic timing analysis, and entertainment content development | Dec 6, 2026 |
 | 📂 [Conformal_Map_GIMP_3.2](https://github.com/fabioc-aloha/Conformal_Map_GIMP_3.2) | GIMP 3 plugin that transforms images through conformal maps (complex functions preserving local angles), with grid and domain-coloring analysis layers. | Nov 6, 2026 |
 | 📂🪦 [copilot-enhancement-patterns](https://github.com/fabioc-aloha/copilot-enhancement-patterns) 🤖 | M365 Copilot declarative agent for writing better prompts using Dialog Engineering | Apr 25, 2026 |
 | 🔒 [copilot-knowledge-work-setup](https://github.com/fabioc-aloha/copilot-knowledge-work-setup) 🤖 | Portable GitHub Copilot setup for business analysis, knowledge work, Microsoft 365, Fabric, Power BI, Azure, and read-only SQL workflows | Nov 6, 2026 |
@@ -201,14 +202,15 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [executive-coach](https://github.com/fabioc-aloha/executive-coach) 🤖 | Revolutionary Human-AI Learning Partnership specializing in executive coaching and leadership development through conversational learning methodology | Nov 6, 2026 |
 | 🔒🪦 [FabricCapacity](https://github.com/fabioc-aloha/FabricCapacity) 🤖 | Production blueprint for an EU-resident, compliance-certified analytics platform — enabling regulated workloads to operate within European data sovereignty boundaries while clearing privacy, security, responsible-AI, and threat-modeling gates. | May 12, 2026 |
 | 🔒 [gavi](https://github.com/fabioc-aloha/gavi) 🤖 | A configured Alex cognitive architecture workspace (edition 3.5.0): agents, instructions, and skills, with the Right to Act analysis and edition documents. | Nov 9, 2026 |
+| 📂 [hardware-hacking-with-muse](https://github.com/fabioc-aloha/hardware-hacking-with-muse) 🤖 | Hardware hacking with Muse: Muse gadget firmware mods, gadget skills, handheld ports and hackable-device research. | Dec 6, 2026 |
 | 🔒 [kaggle](https://github.com/fabioc-aloha/kaggle) 🤖 | Working repo for a long-horizon Kaggle campaign: research, tooling, and per-competition work. | Nov 6, 2026 |
 | 🔒 [Karpathy_Loop](https://github.com/fabioc-aloha/Karpathy_Loop) 🤖 | Karpathy Loop: text-substrate self-improvement loop for Alyva's brain | Nov 6, 2026 |
 | 🔒 [LearnAI](https://github.com/fabioc-aloha/LearnAI) 🤖 | Developer and publisher of a free AI skills training platform at learnai.correax.com. New use cases for AI are researched, training is developed, and the result is delivered in a friendly interface. Workshop playbooks, Dialog Engineering foundation, and verified LinkedIn-shareable certificates of completion. | Nov 6, 2026 |
 | 🔒 [lemo-opuscar-studio](https://github.com/fabioc-aloha/lemo-opuscar-studio) 🤖 | Code-rendered film studio for Lemo-Opuscar, GitHub Copilot and VS Code | Nov 6, 2026 |
 | 🔒 [mailbox-management](https://github.com/fabioc-aloha/mailbox-management) | Design-first Python tool for managing a large M365 mailbox via Microsoft Graph, with a semantic classifier for RFC 8058 auto-unsubscribe. | Nov 6, 2026 |
 | 📂 [markdown-to-pdf](https://github.com/fabioc-aloha/markdown-to-pdf) 🤖 | Professional Markdown to PDF conversion with APA 7th edition formatting, Mermaid diagrams, and extensive customization | Nov 6, 2026 |
-| 🔒 [mcp-data-broker](https://github.com/fabioc-aloha/mcp-data-broker) | Enterprise-compliant MCP broker for Azure SQL / Fabric / semantic models - user-BYOI auth via Entra JWT, server-side MSI to data sources | Nov 6, 2026 |
-| 📂 [mcp-toolkit](https://github.com/fabioc-aloha/mcp-toolkit) | Six skills for authoring, testing, hardening and operating MCP servers. Curated for the Alex ACT Plugin Mall. | Nov 6, 2026 |
+| 🔒 [mcp-data-broker](https://github.com/fabioc-aloha/mcp-data-broker) | Enterprise-compliant MCP broker for Azure SQL / Fabric / semantic models, with user-BYOI auth via Entra JWT. Works with Claude and any MCP client. | Dec 6, 2026 |
+| 📂 [mcp-toolkit](https://github.com/fabioc-aloha/mcp-toolkit) | Six skills for authoring, testing, hardening, and operating MCP servers, in Claude Agent Skills format. Curated for the Alex ACT Plugin Mall. | Dec 6, 2026 |
 | 🔒🪦 [Mystery](https://github.com/fabioc-aloha/Mystery) 🤖 | Dead Letter — An AI-driven mystery game where every playthrough is unique | Apr 25, 2026 |
 | 📂 [org-report](https://github.com/fabioc-aloha/org-report) | Copilot CLI plugin: generate executive org briefs from Microsoft 365 signals via WorkIQ | Nov 6, 2026 |
 | 📂 [papercopilot](https://github.com/fabioc-aloha/papercopilot) 🤖 | A Copilot for drafting research papers. | Nov 6, 2026 |
@@ -223,7 +225,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [the-defensible-decision](https://github.com/fabioc-aloha/the-defensible-decision) 🤖 | Companion website for The Defensible Decision, Fabio Correa's guide to AI-assisted business analytics. | Nov 6, 2026 |
 | 📂 [tldr](https://github.com/fabioc-aloha/tldr) 🤖 | Local-only Windows document summarizer for highly sensitive information that cannot leave the machine. Powered by Phi-4 Mini via Microsoft Foundry Local: no cloud, no API keys, no telemetry. Drop a PDF, DOCX, or text, pick from five styles and three detail levels, hear it read aloud. Self-contained single-file exe, runs on CPU, GPU, or NPU. | Nov 6, 2026 |
 | 📂 [youtube-mcp-server](https://github.com/fabioc-aloha/youtube-mcp-server) 🤖 | Legacy standalone MCP server source. Active development moved to github.com/fabioc-aloha/youtube-mcp-tools. | Nov 6, 2026 |
-| 📂 [youtube-mcp-tools](https://github.com/fabioc-aloha/youtube-mcp-tools) 🤖 | Canonical YouTube intelligence for VS Code and modern MCP hosts. | Nov 6, 2026 |
+| 📂 [youtube-mcp-tools](https://github.com/fabioc-aloha/youtube-mcp-tools) 🤖 | Canonical YouTube intelligence for Claude, VS Code, and modern MCP hosts: evidence-first video research, transcripts, and flashcards via the YouTube Data API. | Dec 6, 2026 |
 
 ### Data & Analytics
 
@@ -286,7 +288,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 |------|-------------|---------|
 | 🔒 [Alex_Scout_Integration](https://github.com/fabioc-aloha/Alex_Scout_Integration) | Scout Evidence Library: curated local record of the 2026-08-26 Scout discovery and integration evidence. | Nov 6, 2026 |
 | 🔒 [books-correax](https://github.com/fabioc-aloha/books-correax) 🤖 | The Alex Finch Library catalog and companion resources for books.correax.com | Nov 6, 2026 |
-| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Custom Muse Gadget firmware for the Waveshare 1.75C: live voice, avatar sync, and feature work on the Muse Gadget SDK | Dec 2, 2026 |
+| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Custom Muse Gadget firmware for the Waveshare 1.75C: live voice, avatar sync, and feature work on the Muse Gadget SDK | Dec 6, 2026 |
 
 ### Creative & Personal
 
@@ -299,7 +301,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [amidar](https://github.com/fabioc-aloha/amidar) | Grid Runner: an original grid-capture arcade game in TypeScript and Canvas 2D (Vite), built as a pure static bundle. | Nov 6, 2026 |
 | 🔒 [brigade](https://github.com/fabioc-aloha/brigade) 🤖 | The Smart Brigade: a kitchen of gadget handoffs, where each gadget does the part it is best at and hands off to the next. Recipes, repertoires, and the evidence behind them. | Dec 5, 2026 |
 | 🔒 [circuit-breaker-handheld](https://github.com/fabioc-aloha/circuit-breaker-handheld) 🤖 | Boss-rush block stacker for handhelds. A Godot 4 port of the Circuit Breaker web game, built for the Anbernic RG Rotate. | Oct 31, 2026 |
-| 📂 [Comedy](https://github.com/fabioc-aloha/Comedy) 🤖 | Comedy writing and humor generation platform with AI-assisted joke creation, comedic timing analysis, and entertainment content development | Nov 6, 2026 |
 | 📂 [Creative](https://github.com/fabioc-aloha/Creative) 🤖 | Creative writing and content generation tools with AI-powered assistance for storytelling, ideation, and artistic expression | Nov 6, 2026 |
 | 🔒 [dogs](https://github.com/fabioc-aloha/dogs) 🤖 | Evidence-informed foundation for managing a household's dog health records, routines, and behavioral observations. | Nov 6, 2026 |
 | 🔒 [emojify](https://github.com/fabioc-aloha/emojify) | Browser-local adaptive emoji mosaic proof of concept | Nov 6, 2026 |
