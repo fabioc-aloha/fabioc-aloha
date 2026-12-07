@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=c5a50fc1b2">
-<img src="portfolio.svg?v=0451719dce" alt="Portfolio dashboard: 147 repositories, 133 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=6c119bb317">
+<img src="portfolio.svg?v=873af4a125" alt="Portfolio dashboard: 147 repositories, 133 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -172,7 +172,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [Alex_ACT_Extension](https://github.com/fabioc-aloha/Alex_ACT_Extension) | VS Code extension for Alex ACT Edition -- Artificial Critical Thinking for GitHub Copilot. One-click brain bootstrap, upgrade, status, and Plugin Mall search. | Aug 6, 2026 |
 | 📂 [Alex_ACT_Illustrator_Plugin](https://github.com/fabioc-aloha/Alex_ACT_Illustrator_Plugin) 🤖 | Alex - ACT Edition plugin: pick the right chart, then render it locally via the microsoft/flint-chart MCP server (Vega-Lite / ECharts / Chart.js). | Nov 6, 2026 |
 | 🔒 [Alex_ACT_Memory](https://github.com/fabioc-aloha/Alex_ACT_Memory) | Shared memory bus for ACT-Edition heirs (peer-to-peer) | Nov 6, 2026 |
-| 🔒 [Alex_ACT_ONE_Steward](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward) 🤖 | Steward for Alex ACT ONE, the Plugin Mall, and the ACT framework | Nov 8, 2026 |
+| 🔒 [Alex_ACT_ONE_Steward](https://github.com/fabioc-aloha/Alex_ACT_ONE_Steward) 🤖 [archived] | Steward for Alex ACT ONE, the Plugin Mall, and the ACT framework | Dec 6, 2026 |
 | 📂 [Alex_ACT_Scout](https://github.com/fabioc-aloha/Alex_ACT_Scout) 🤖 | Installable Microsoft Scout skills for disciplined analysis and engineering work, from the Alex ACT family. | Nov 6, 2026 |
 | 🔒 [Alex_ACT_Steward](https://github.com/fabioc-aloha/Alex_ACT_Steward) 🤖 | Top-of-chain steward for the Alex ACT plugin-architecture lineage. Successor to Alex_ACT_Supervisor (per AlexMaster -> Alex_ACT_Supervisor -> Alex_ACT_Steward generational-rename precedent). Founding artifact is Alex_ACT_Steward_Plan.md. | Nov 6, 2026 |
 | 🔒 [Alex_ACT_Supervisor](https://github.com/fabioc-aloha/Alex_ACT_Supervisor) 🤖 | Keeps the ACT fleet trustworthy — curates the heir template and skill marketplace, triages real-world feedback, and ships disciplined releases so every deployed AI assistant stays coherent, current, and accountable. | Nov 6, 2026 |
@@ -297,7 +297,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [Alex_Travel_Nerd](https://github.com/fabioc-aloha/Alex_Travel_Nerd) 🤖 | Personal multi-trip travel-planning workspace curated by Alex Travel Nerd (ACT Edition heir). One folder per trip. | Jun 16, 2026 |
 | 🔒 [Alex_Wallpapers](https://github.com/fabioc-aloha/Alex_Wallpapers) | Seam-safe ultrawide wallpapers and generator | Nov 6, 2026 |
 | 🔒 [alex-editor](https://github.com/fabioc-aloha/alex-editor) 🤖 | HBR publication pipeline and Alex cognitive architecture workspace | Nov 6, 2026 |
-| 📂 [AlexCook](https://github.com/fabioc-aloha/AlexCook) 🤖 | The Alex Cookbook - An AI-generated family cookbook with 100+ recipes. IBS-friendly options, picky-eater approved, and yes, theres a whole chapter for the dogs. | Nov 6, 2026 |
+| 📂 [AlexCook](https://github.com/fabioc-aloha/AlexCook) 🤖 | The Alex Cookbook - An AI-generated family cookbook with 100+ recipes. IBS-friendly options, picky-eater approved, and yes, theres a whole chapter for the dogs. | Dec 7, 2026 |
 | 🔒 [amidar](https://github.com/fabioc-aloha/amidar) | Grid Runner: an original grid-capture arcade game in TypeScript and Canvas 2D (Vite), built as a pure static bundle. | Nov 6, 2026 |
 | 🔒 [brigade](https://github.com/fabioc-aloha/brigade) 🤖 | The Smart Brigade: a kitchen of gadget handoffs, where each gadget does the part it is best at and hands off to the next. Recipes, repertoires, and the evidence behind them. | Dec 5, 2026 |
 | 🔒 [circuit-breaker-handheld](https://github.com/fabioc-aloha/circuit-breaker-handheld) 🤖 | Boss-rush block stacker for handhelds. A Godot 4 port of the Circuit Breaker web game, built for the Anbernic RG Rotate. | Oct 31, 2026 |
