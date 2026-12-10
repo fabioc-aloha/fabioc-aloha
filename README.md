@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=58fbafdd46">
-<img src="portfolio.svg?v=9c6c169bf9" alt="Portfolio dashboard: 148 repositories, 134 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=1f5d6324b4">
+<img src="portfolio.svg?v=a822f042bd" alt="Portfolio dashboard: 151 repositories, 137 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -160,6 +160,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [ACT_Skills_for_Scout](https://github.com/fabioc-aloha/ACT_Skills_for_Scout) | Production-ready user-global ACT skills and Flint charting bundle for Microsoft Scout. | Aug 28, 2026 |
 | 🔒 [Agency](https://github.com/fabioc-aloha/Agency) 🤖 | Alex cognitive architecture workspace for enterprise capability testing: agents and integrations exercised against ADO, ServiceTree, M365, IcM, and Kusto scenarios. | Nov 9, 2026 |
 | 🔒 [AI_Talks](https://github.com/fabioc-aloha/AI_Talks) 🤖 | Slides, notes, and materials for Fabio Correa's talks on AI. | Nov 6, 2026 |
+| 🔒 [ai-stock-tracker](https://github.com/fabioc-aloha/ai-stock-tracker) | AI Stocks & My Retirement: a Muse Space tracking 15 AI stocks vs the market and every sector, with Fabio's Fidelity 401(k) snapshot analysis, switch options, and Raymond James holdings. Docs and replication notes; the live app is a Muse Space. | Dec 8, 2026 |
 | 🔒 [ai-tldr](https://github.com/fabioc-aloha/ai-tldr) 🤖 | Audio-first on-device LLM reading app (planning phase) | Nov 6, 2026 |
 | 📂🪦 [ai-wallpaper-generator](https://github.com/fabioc-aloha/ai-wallpaper-generator) 🤖 | AI-powered wallpaper generator PWA optimized for iPhone 16 Pro using Azure serverless and Replicate AI | Feb 21, 2026 |
 | 🔒 [AIRS](https://github.com/fabioc-aloha/AIRS) 🤖 | DBA dissertation project: development and validation of the AI Readiness Scales (AIRS), the instrument behind AIRS-16. | Nov 6, 2026 |
@@ -211,10 +212,12 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [markdown-to-pdf](https://github.com/fabioc-aloha/markdown-to-pdf) 🤖 | Professional Markdown to PDF conversion with APA 7th edition formatting, Mermaid diagrams, and extensive customization | Nov 6, 2026 |
 | 🔒 [mcp-data-broker](https://github.com/fabioc-aloha/mcp-data-broker) | Enterprise-compliant MCP broker for Azure SQL / Fabric / semantic models, with user-BYOI auth via Entra JWT. Works with Claude and any MCP client. | Dec 6, 2026 |
 | 📂 [mcp-toolkit](https://github.com/fabioc-aloha/mcp-toolkit) | Six skills for authoring, testing, hardening, and operating MCP servers, in Claude Agent Skills format. Curated for the Alex ACT Plugin Mall. | Dec 6, 2026 |
+| 🔒 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 9, 2026 |
 | 🔒🪦 [Mystery](https://github.com/fabioc-aloha/Mystery) 🤖 | Dead Letter — An AI-driven mystery game where every playthrough is unique | Apr 25, 2026 |
 | 📂 [org-report](https://github.com/fabioc-aloha/org-report) | Copilot CLI plugin: generate executive org briefs from Microsoft 365 signals via WorkIQ | Nov 6, 2026 |
 | 📂 [papercopilot](https://github.com/fabioc-aloha/papercopilot) 🤖 | A Copilot for drafting research papers. | Nov 6, 2026 |
 | 🔒 [PC_Plus](https://github.com/fabioc-aloha/PC_Plus) 🤖 | Local AI stack on a Snapdragon X Plus Copilot+ PC - Foundry Local, Ollama, LM Studio, Foundry Toolkit, and ONNX Runtime QNN docs | Nov 6, 2026 |
+| 🔒 [qualtrics-xm-api-reference](https://github.com/fabioc-aloha/qualtrics-xm-api-reference) | Qualtrics XM Public API v3 reference: first-party documentation brief, parameters and PII column filtering, server-side settings, and practitioner notes. HTML for reading, Markdown for GitHub Copilot reference. | Dec 8, 2026 |
 | 🔒 [QuestionnaireFlow](https://github.com/fabioc-aloha/QuestionnaireFlow) 🤖 [archived] | Programmable Qualtrics survey lifecycle for a single tenant: read, author, and manage surveys as code. (Archived) | Sep 22, 2026 |
 | 🔒 [scout-workspaces](https://github.com/fabioc-aloha/scout-workspaces) | Scratchpad and UAT artifacts from Scout workspaces: screenshots, deck renders, and working files for AI Wars, AIRS, and Headstart projects. | Nov 9, 2026 |
 | 🔒 [Self-Learning-Vibe-Coding](https://github.com/fabioc-aloha/Self-Learning-Vibe-Coding) 🤖 | Imagine having an AI coding assistant that doesn't just help you today but *actually gets better* with every mistake it makes. An assistant that learns your code style, remembers project-specific details, and builds a knowledge base of solutions to problems it once struggled with. | Nov 6, 2026 |
