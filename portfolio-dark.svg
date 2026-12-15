@@ -159,7 +159,7 @@
   <line x1="320" y1="243" x2="600" y2="243" stroke="url(#accentGrad)" stroke-width="2" opacity="0.6"/>
 
   <!-- CorreaX branding badge -->
-  <g transform="translate(320, 255)" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#94a3b8"><text letter-spacing="1">UPDATED</text><text x="70" font-weight="700">Dec 13 2026 20:29 EST</text></g>
+  <g transform="translate(320, 255)" font-family="Segoe UI, system-ui, sans-serif" font-size="12" fill="#94a3b8"><text letter-spacing="1">UPDATED</text><text x="70" font-weight="700">Dec 15 2026 02:13 EST</text></g>
 
   <!-- Tech circuit decorations on right -->
   <g opacity="0.25">
@@ -221,10 +221,10 @@
 <text x="14" y="62" font-size="12" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Flagship</text>
 <text x="390" y="62" text-anchor="end" font-size="12" font-weight="700" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">12</text>
 <text x="14" y="89" font-size="12" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Notable</text>
-<text x="390" y="89" text-anchor="end" font-size="12" font-weight="700" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">124</text>
+<text x="390" y="89" text-anchor="end" font-size="12" font-weight="700" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">123</text>
 <text x="14" y="116" font-size="12" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Standard</text>
 <text x="390" y="116" text-anchor="end" font-size="12" font-weight="700" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">1</text>
 <text x="14" y="143" font-size="12" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Dormant (180+ days)</text>
-<text x="390" y="143" text-anchor="end" font-size="12" font-weight="700" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">14</text></g>
+<text x="390" y="143" text-anchor="end" font-size="12" font-weight="700" fill="#e6edf3" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">15</text></g>
 </g>
 </svg>

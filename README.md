@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=aa55c5232d">
-<img src="portfolio.svg?v=56fd1d20ed" alt="Portfolio dashboard: 151 repositories, 136 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=bfa4af4c4e">
+<img src="portfolio.svg?v=ab573e2c2b" alt="Portfolio dashboard: 151 repositories, 136 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -103,7 +103,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > A production Spotify and YouTube integration packaged as Claude skills, with OAuth 2.0 and forty-plus methods covering playback, playlists, and library management. It doubles as a toolkit for building skills of your own, and it is the reference implementation Fabio points to for what a finished skill looks like.
 >
-> 🐍 `Python` · ⭐ 18
+> 🐍 `Python` · ⭐ 19
 >
 > 🎒 `agent-skills` 🤖 `ai` 🏷️ `anthropic` 🏷️ `api-wrapper` 🏷️ `claude` 🏷️ `claude-ai` 🎒 `claude-skills` 🏷️ `examples` 🎵 `music` 🏷️ `oauth2` 🏷️ `playlists` 🐍 `python` 🏷️ `skill-development` 🎒 `skills` 🏷️ `spotify-api` 🏷️ `tutorial` 🏷️ `youtube` 🏷️ `youtube-api`
 
@@ -298,7 +298,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 
 | Repo | Description | Updated |
 |------|-------------|---------|
-| 🔒 [Alex_Travel_Nerd](https://github.com/fabioc-aloha/Alex_Travel_Nerd) 🤖 | Personal multi-trip travel-planning workspace curated by Alex Travel Nerd (ACT Edition heir). One folder per trip. | Jun 16, 2026 |
+| 🔒🪦 [Alex_Travel_Nerd](https://github.com/fabioc-aloha/Alex_Travel_Nerd) 🤖 | Personal multi-trip travel-planning workspace curated by Alex Travel Nerd (ACT Edition heir). One folder per trip. | Jun 16, 2026 |
 | 🔒 [Alex_Wallpapers](https://github.com/fabioc-aloha/Alex_Wallpapers) | Seam-safe ultrawide wallpapers and generator | Nov 6, 2026 |
 | 🔒 [alex-editor](https://github.com/fabioc-aloha/alex-editor) 🤖 | HBR publication pipeline and Alex cognitive architecture workspace | Nov 6, 2026 |
 | 📂 [AlexCook](https://github.com/fabioc-aloha/AlexCook) 🤖 | The Alex Cookbook - An AI-generated family cookbook with 100+ recipes. IBS-friendly options, picky-eater approved, and yes, theres a whole chapter for the dogs. | Dec 7, 2026 |
