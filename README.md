@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=bfa4af4c4e">
-<img src="portfolio.svg?v=ab573e2c2b" alt="Portfolio dashboard: 151 repositories, 136 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=a7031f4a31">
+<img src="portfolio.svg?v=383c154763" alt="Portfolio dashboard: 152 repositories, 137 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -237,6 +237,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [Alex_ACT_DDA](https://github.com/fabioc-aloha/Alex_ACT_DDA) 🤖 | Illustrator studio for The Defensible Decision, Fabio Correa's book on AI-assisted business analytics: figure and illustration production. | Nov 6, 2026 |
 | 📂 [Alex_ACT_Visual_Storytelling](https://github.com/fabioc-aloha/Alex_ACT_Visual_Storytelling) 🤖 [archived] | Visual storytelling plugin factory for the ACT fleet. Develops, tests, and publishes modular plugins (chart selection, data prep, datasource connectors, delivery targets) to Alex_ACT_Plugin_Mall. | Nov 6, 2026 |
 | 🔒 [analytics-correax](https://github.com/fabioc-aloha/analytics-correax) 🤖 | CorreaX Constellation Tracker - Azure Functions + Table Storage analytics stack (successor to Umami-based tracker-correax) | Nov 6, 2026 |
+| 🔒 [data-formulator](https://github.com/fabioc-aloha/data-formulator) 🤖 | Private copy of microsoft/data-formulator with bug audit findings | Dec 15, 2026 |
 | 📂 [data-formulator-vscode](https://github.com/fabioc-aloha/data-formulator-vscode) 🤖 | VS Code packaging of Microsoft Research's Data Formulator: AI-powered data exploration and visualization. (Drafted from the README; confirm.) | Nov 6, 2026 |
 | 🔒 [fabioc-environment](https://github.com/fabioc-aloha/fabioc-environment) | Captures the installed tools and user-level configuration behind Fabio's development root, keeping observed machine state separate from inferred repo requirements, with credential-shaped data rejected before it is tracked. | Nov 6, 2026 |
 | 🔒 [KalabashDashboard](https://github.com/fabioc-aloha/KalabashDashboard) 🤖 | Professional desktop financial market tracking with 8-Factor Investment Rating System, 60+ financial ratios, advanced technical indicators (Bollinger Bands, RSI, MACD, Stochastic), and comprehensive Learn section with 17 illustrated financial terms. Built with React + TypeScript + Electron. | Nov 6, 2026 |
