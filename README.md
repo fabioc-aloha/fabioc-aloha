@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=a7031f4a31">
-<img src="portfolio.svg?v=383c154763" alt="Portfolio dashboard: 152 repositories, 137 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=1bed227b54">
+<img src="portfolio.svg?v=ccfcbdc3d5" alt="Portfolio dashboard: 152 repositories, 137 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
