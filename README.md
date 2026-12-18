@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=bad2bc997c">
-<img src="portfolio.svg?v=8631198376" alt="Portfolio dashboard: 152 repositories, 137 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=955dc72a6c">
+<img src="portfolio.svg?v=e9a4d311af" alt="Portfolio dashboard: 155 repositories, 140 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -43,7 +43,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > The ACT framework ported to Muse. Sixty skills triaged to fifty-two, each kept only for what Muse does not already do natively. The same discipline running on a second host shows the partnership lives in the method.
 >
-> 🌐 `HTML`
+> 🌐 `HTML` · ⭐ 1
 >
 > 🎒 `agent-skills` 🤖 `ai` 🤖 `ai-agents` 🏷️ `claude` 💭 `critical-thinking` ✍️ `prompt-engineering`
 
@@ -240,6 +240,8 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [data-formulator](https://github.com/fabioc-aloha/data-formulator) 🤖 | Private copy of microsoft/data-formulator with bug audit findings | Dec 15, 2026 |
 | 📂 [data-formulator-vscode](https://github.com/fabioc-aloha/data-formulator-vscode) 🤖 | VS Code packaging of Microsoft Research's Data Formulator: AI-powered data exploration and visualization. (Drafted from the README; confirm.) | Nov 6, 2026 |
 | 🔒 [fabioc-environment](https://github.com/fabioc-aloha/fabioc-environment) | Captures the installed tools and user-level configuration behind Fabio's development root, keeping observed machine state separate from inferred repo requirements, with credential-shaped data rejected before it is tracked. | Nov 6, 2026 |
+| 🔒 [formulator-hardening](https://github.com/fabioc-aloha/formulator-hardening) 🤖 | Security-hardened Data Formulator for enterprise deployment. Private incubation. | Dec 17, 2026 |
+| 🔒 [health-reports](https://github.com/fabioc-aloha/health-reports) | Private health documentation, data-source inventory, and reports for Fabio Correa. Personal health information, never public. | Dec 17, 2026 |
 | 🔒 [KalabashDashboard](https://github.com/fabioc-aloha/KalabashDashboard) 🤖 | Professional desktop financial market tracking with 8-Factor Investment Rating System, 60+ financial ratios, advanced technical indicators (Bollinger Bands, RSI, MACD, Stochastic), and comprehensive Learn section with 17 illustrated financial terms. Built with React + TypeScript + Electron. | Nov 6, 2026 |
 | 🔒 [PBI-Visual-Assistant](https://github.com/fabioc-aloha/PBI-Visual-Assistant) 🤖 | AI-powered Power BI report and visualization design, powered by Alex | Nov 6, 2026 |
 | 🔒 [portfolio-rehearsal-10k](https://github.com/fabioc-aloha/portfolio-rehearsal-10k) | Private rehearsal lab for a $10,000 investment simulation with real market data — strategy design, paper portfolio, decision journal, and broker evaluation for an eventual dedicated live account. | Dec 11, 2026 |
@@ -334,6 +336,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [seo-correax](https://github.com/fabioc-aloha/seo-correax) 🤖 | Cross-site SEO, search visibility, and discoverability operations for CorreaX web properties. | Nov 6, 2026 |
 | 🔒 [TheEditor](https://github.com/fabioc-aloha/TheEditor) 🤖 | An editorial workbench for technical books, built around findings an author can act on. | Nov 8, 2026 |
 | 🔒 [VideoScout](https://github.com/fabioc-aloha/VideoScout) | VideoScout: finds the videos worth watching for what you are trying to accomplish. | Nov 6, 2026 |
+| 🔒 [watchface-lab](https://github.com/fabioc-aloha/watchface-lab) 🤖 | Real Apple Watch faces that install as .watchface files: design rules, reverse-engineered file structure, builder, and finished faces. No gallery app, no 1-hour fade. | Dec 18, 2026 |
 | 🔒 [world-time-zone-conv](https://github.com/fabioc-aloha/world-time-zone-conv) 🤖 | World time zone converter. | Nov 6, 2026 |
 <!-- PORTFOLIO:END -->
 
