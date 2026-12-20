@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=fc915754af">
-<img src="portfolio.svg?v=193ea717bc" alt="Portfolio dashboard: 155 repositories, 140 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=327bb20fbb">
+<img src="portfolio.svg?v=6badecfbd1" alt="Portfolio dashboard: 155 repositories, 140 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -194,7 +194,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [canvas-course-package-starter](https://github.com/fabioc-aloha/canvas-course-package-starter) | Institution-neutral Canvas course package for DDA 601, The Defensible Decision: pairs the book and its Practice Workbook with the Starbucks Operations capstone. | Nov 6, 2026 |
 | 🔒 [ChatGPT](https://github.com/fabioc-aloha/ChatGPT) 🤖 | OpenAI Implementation Specialist - Expert guidance for function calling, API integration, and sophisticated AI implementations with comprehensive educational framework | Nov 6, 2026 |
 | 📂 [ChessCoach](https://github.com/fabioc-aloha/ChessCoach) 🤖 | AI-powered chess coaching platform with dual-engine analysis (Stockfish + Maia-2), Azure OpenAI coaching, and real-time game analysis | Nov 6, 2026 |
-| 📂 [Comedy](https://github.com/fabioc-aloha/Comedy) 🤖 | Comedy writing and humor generation platform with AI-assisted joke creation, comedic timing analysis, and entertainment content development | Dec 6, 2026 |
+| 📂 [Comedy](https://github.com/fabioc-aloha/Comedy) 🤖 | Comedy writing and humor generation platform with AI-assisted joke creation, comedic timing analysis, and entertainment content development | Dec 19, 2026 |
 | 📂 [Conformal_Map_GIMP_3.2](https://github.com/fabioc-aloha/Conformal_Map_GIMP_3.2) | GIMP 3 plugin that transforms images through conformal maps (complex functions preserving local angles), with grid and domain-coloring analysis layers. | Nov 6, 2026 |
 | 📂🪦 [copilot-enhancement-patterns](https://github.com/fabioc-aloha/copilot-enhancement-patterns) 🤖 | M365 Copilot declarative agent for writing better prompts using Dialog Engineering | Apr 25, 2026 |
 | 🔒 [copilot-knowledge-work-setup](https://github.com/fabioc-aloha/copilot-knowledge-work-setup) 🤖 | Portable GitHub Copilot setup for business analysis, knowledge work, Microsoft 365, Fabric, Power BI, Azure, and read-only SQL workflows | Nov 6, 2026 |
