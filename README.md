@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=5b0d2fae0b">
-<img src="portfolio.svg?v=bcd7d4aa35" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=f2fcd96dc4">
+<img src="portfolio.svg?v=53bc3bc95e" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -242,7 +242,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [data-formulator-vscode](https://github.com/fabioc-aloha/data-formulator-vscode) 🤖 | VS Code packaging of Microsoft Research's Data Formulator: AI-powered data exploration and visualization. (Drafted from the README; confirm.) | Nov 6, 2026 |
 | 🔒 [fabioc-environment](https://github.com/fabioc-aloha/fabioc-environment) | Captures the installed tools and user-level configuration behind Fabio's development root, keeping observed machine state separate from inferred repo requirements, with credential-shaped data rejected before it is tracked. | Nov 6, 2026 |
 | 🔒 [formulator-hardening](https://github.com/fabioc-aloha/formulator-hardening) 🤖 | Security-hardened Data Formulator for enterprise deployment. Private incubation. | Dec 17, 2026 |
-| 🔒 [health-reports](https://github.com/fabioc-aloha/health-reports) | Private health documentation, data-source inventory, and reports for Fabio Correa. Personal health information, never public. | Dec 17, 2026 |
+| 🔒 [health-reports](https://github.com/fabioc-aloha/health-reports) | Private health documentation, data-source inventory, and reports for Fabio Correa. Personal health information, never public. | Dec 23, 2026 |
 | 🔒 [KalabashDashboard](https://github.com/fabioc-aloha/KalabashDashboard) 🤖 | Professional desktop financial market tracking with 8-Factor Investment Rating System, 60+ financial ratios, advanced technical indicators (Bollinger Bands, RSI, MACD, Stochastic), and comprehensive Learn section with 17 illustrated financial terms. Built with React + TypeScript + Electron. | Nov 6, 2026 |
 | 🔒 [PBI-Visual-Assistant](https://github.com/fabioc-aloha/PBI-Visual-Assistant) 🤖 | AI-powered Power BI report and visualization design, powered by Alex | Nov 6, 2026 |
 | 🔒 [portfolio-rehearsal-10k](https://github.com/fabioc-aloha/portfolio-rehearsal-10k) | Private rehearsal lab for a $10,000 investment simulation with real market data — strategy design, paper portfolio, decision journal, and broker evaluation for an eventual dedicated live account. | Dec 11, 2026 |
