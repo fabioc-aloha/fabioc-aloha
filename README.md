@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=f2fcd96dc4">
-<img src="portfolio.svg?v=53bc3bc95e" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=c6785de185">
+<img src="portfolio.svg?v=b834426de1" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -296,7 +296,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 |------|-------------|---------|
 | 🔒 [Alex_Scout_Integration](https://github.com/fabioc-aloha/Alex_Scout_Integration) | Scout Evidence Library: curated local record of the 2026-08-26 Scout discovery and integration evidence. | Nov 6, 2026 |
 | 🔒 [books-correax](https://github.com/fabioc-aloha/books-correax) 🤖 | The Alex Finch Library catalog and companion resources for books.correax.com | Nov 6, 2026 |
-| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Custom Muse Gadget firmware for the Waveshare 1.75C: live voice, avatar sync, and feature work on the Muse Gadget SDK | Dec 6, 2026 |
 
 ### Creative & Personal
 
@@ -316,6 +315,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [gravitas](https://github.com/fabioc-aloha/gravitas) 🤖 | Gravitas: generative black-hole scenes, grounded in relativity. | Nov 6, 2026 |
 | 🔒🪦 [health](https://github.com/fabioc-aloha/health) 🤖 | Turn your own medical records into clear answers and better conversations with your care team. Personal grounding, not population averages. A decision-support companion for the patient — every finding routes to a provider conversation, never replaces one. | May 6, 2026 |
 | 🔒 [JollyAssistant](https://github.com/fabioc-aloha/JollyAssistant) | Snapshot backup of Jolly, a personal Muse assistant environment. | Nov 6, 2026 |
+| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 23, 2026 |
 | 🔒 [www-correax](https://github.com/fabioc-aloha/www-correax) 🤖 | Personal site (www.correax.com / contact.correax.com) + canonical resume - spun off from fabioc-aloha/job 2026-06-27 | Nov 6, 2026 |
 
 ### Uncategorized
