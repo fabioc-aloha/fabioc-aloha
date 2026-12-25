@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=c6785de185">
-<img src="portfolio.svg?v=b834426de1" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=af5b775e03">
+<img src="portfolio.svg?v=ed13948d86" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -43,7 +43,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > The ACT framework ported to Muse. Sixty skills triaged to fifty-two, each kept only for what Muse does not already do natively. The same discipline running on a second host shows the partnership lives in the method.
 >
-> 🌐 `HTML` · ⭐ 1
+> 🌐 `HTML` · ⭐ 2
 >
 > 🎒 `agent-skills` 🤖 `ai` 🤖 `ai-agents` 🏷️ `claude` 💭 `critical-thinking` ✍️ `prompt-engineering`
 
@@ -330,7 +330,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [development-environment](https://github.com/fabioc-aloha/development-environment) 🤖 | Rebuild and verify a Windows development environment with preview-first setup and read-only drift checks. | Nov 12, 2026 |
 | 🔒 [family-calendar](https://github.com/fabioc-aloha/family-calendar) 🤖 | Family calendar project. | Nov 6, 2026 |
 | 🔒 [helper1](https://github.com/fabioc-aloha/helper1) 🤖 | Documentation workspace: Loop Engineering research, Alex ACT setup evidence, and working notes. | Nov 6, 2026 |
-| 🔒 [kitchen-correax](https://github.com/fabioc-aloha/kitchen-correax) 🤖 | kitchen.correax.com — test site for kitchen gadget handoffs: each gadget does its best part, then hands off to the next. | Nov 26, 2026 |
+| 🔒 [kitchen-correax](https://github.com/fabioc-aloha/kitchen-correax) 🤖 [archived] | kitchen.correax.com — test site for kitchen gadget handoffs: each gadget does its best part, then hands off to the next. | Dec 25, 2026 |
 | 🔒 [LinkedIn-Research](https://github.com/fabioc-aloha/LinkedIn-Research) 🤖 | Assistant-supported LinkedIn research, drafting, and engagement workflow (private) | Nov 6, 2026 |
 | 🔒 [macosapp](https://github.com/fabioc-aloha/macosapp) | Fabio's first macOS app: a SwiftUI treat counter for Jolly the dog. | Nov 9, 2026 |
 | 🔒 [media-review-hub](https://github.com/fabioc-aloha/media-review-hub) 🤖 | Media review hub. | Nov 6, 2026 |
