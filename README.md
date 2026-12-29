@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=af5b775e03">
-<img src="portfolio.svg?v=ed13948d86" alt="Portfolio dashboard: 156 repositories, 141 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=c779781cc3">
+<img src="portfolio.svg?v=6f3b58dd90" alt="Portfolio dashboard: 159 repositories, 143 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -33,7 +33,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > Critical thinking as an installable skills pack for GitHub Copilot. Sixty skills, fifteen prompts, and fifteen always-on instructions teach the AI partner to frame problems, test its own work, and write prose people finish. One install serves Copilot CLI, VS Code, Scout, and the Copilot app.
 >
-> 🌐 `HTML`
+> 🌐 `HTML` · ⭐ 1
 >
 > 🎒 `agent-skills` 🤖 `ai` 🤖 `ai-agents` 🏷️ `code-review` 🧩 `copilot` 💭 `critical-thinking` 🧩 `github-copilot` 🏷️ `mcp` ✍️ `prompt-engineering`
 
@@ -43,7 +43,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 >
 > The ACT framework ported to Muse. Sixty skills triaged to fifty-two, each kept only for what Muse does not already do natively. The same discipline running on a second host shows the partnership lives in the method.
 >
-> 🌐 `HTML` · ⭐ 2
+> 🌐 `HTML` · ⭐ 7
 >
 > 🎒 `agent-skills` 🤖 `ai` 🤖 `ai-agents` 🏷️ `claude` 💭 `critical-thinking` ✍️ `prompt-engineering`
 
@@ -153,6 +153,18 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 |------|-------------|---------|
 | 🔒🪦 [AcademicPublications](https://github.com/fabioc-aloha/AcademicPublications) 🤖 | Academic portfolio website built with GitHub Pages | Apr 25, 2026 |
 
+### Muse Projects
+
+| Repo | Description | Updated |
+|------|-------------|---------|
+| 🔒 [ai-stock-tracker](https://github.com/fabioc-aloha/ai-stock-tracker) | AI Stocks & My Retirement: a Muse Space tracking 15 AI stocks vs the market and every sector, with Fabio's Fidelity 401(k) snapshot analysis, switch options, and Raymond James holdings. Docs and replication notes; the live app is a Muse Space. | Dec 8, 2026 |
+| 📂 [freddy-method-dj](https://github.com/fabioc-aloha/freddy-method-dj) | The Freddy Method for AI DJs: journey playlists on Spotify, YouTube, and Apple Music, built from your own library and taste profile. Three skills for Muse, spec-first and approval-gated. | Dec 29, 2026 |
+| 📂 [hardware-hacking-with-muse](https://github.com/fabioc-aloha/hardware-hacking-with-muse) 🤖 | Hardware hacking with Muse: Muse gadget firmware mods, gadget skills, handheld ports and hackable-device research. | Dec 6, 2026 |
+| 📂 [muse-directory](https://github.com/fabioc-aloha/muse-directory) | The Muse Directory: a website directory of complete, adoptable projects for Muse owners: tools, skills, MCP servers, catalogs, and communities. Unofficial, not Meta. | Dec 29, 2026 |
+| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 27, 2026 |
+| 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Dec 29, 2026 |
+| 📂 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 29, 2026 |
+
 ### AI & Machine Learning
 
 | Repo | Description | Updated |
@@ -160,7 +172,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [ACT_Skills_for_Scout](https://github.com/fabioc-aloha/ACT_Skills_for_Scout) | Production-ready user-global ACT skills and Flint charting bundle for Microsoft Scout. | Aug 28, 2026 |
 | 🔒 [Agency](https://github.com/fabioc-aloha/Agency) 🤖 | Alex cognitive architecture workspace for enterprise capability testing: agents and integrations exercised against ADO, ServiceTree, M365, IcM, and Kusto scenarios. | Nov 9, 2026 |
 | 🔒 [AI_Talks](https://github.com/fabioc-aloha/AI_Talks) 🤖 | Slides, notes, and materials for Fabio Correa's talks on AI. | Nov 6, 2026 |
-| 🔒 [ai-stock-tracker](https://github.com/fabioc-aloha/ai-stock-tracker) | AI Stocks & My Retirement: a Muse Space tracking 15 AI stocks vs the market and every sector, with Fabio's Fidelity 401(k) snapshot analysis, switch options, and Raymond James holdings. Docs and replication notes; the live app is a Muse Space. | Dec 8, 2026 |
 | 🔒 [ai-tldr](https://github.com/fabioc-aloha/ai-tldr) 🤖 | Audio-first on-device LLM reading app (planning phase) | Nov 6, 2026 |
 | 📂🪦 [ai-wallpaper-generator](https://github.com/fabioc-aloha/ai-wallpaper-generator) 🤖 | AI-powered wallpaper generator PWA optimized for iPhone 16 Pro using Azure serverless and Replicate AI | Feb 21, 2026 |
 | 🔒 [AIRS](https://github.com/fabioc-aloha/AIRS) 🤖 | DBA dissertation project: development and validation of the AI Readiness Scales (AIRS), the instrument behind AIRS-16. | Nov 6, 2026 |
@@ -203,7 +214,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [executive-coach](https://github.com/fabioc-aloha/executive-coach) 🤖 | Revolutionary Human-AI Learning Partnership specializing in executive coaching and leadership development through conversational learning methodology | Nov 6, 2026 |
 | 🔒🪦 [FabricCapacity](https://github.com/fabioc-aloha/FabricCapacity) 🤖 | Production blueprint for an EU-resident, compliance-certified analytics platform — enabling regulated workloads to operate within European data sovereignty boundaries while clearing privacy, security, responsible-AI, and threat-modeling gates. | May 12, 2026 |
 | 🔒 [gavi](https://github.com/fabioc-aloha/gavi) 🤖 | A configured Alex cognitive architecture workspace (edition 3.5.0): agents, instructions, and skills, with the Right to Act analysis and edition documents. | Nov 9, 2026 |
-| 📂 [hardware-hacking-with-muse](https://github.com/fabioc-aloha/hardware-hacking-with-muse) 🤖 | Hardware hacking with Muse: Muse gadget firmware mods, gadget skills, handheld ports and hackable-device research. | Dec 6, 2026 |
 | 🔒 [kaggle](https://github.com/fabioc-aloha/kaggle) 🤖 | Working repo for a long-horizon Kaggle campaign: research, tooling, and per-competition work. | Nov 6, 2026 |
 | 🔒 [Karpathy_Loop](https://github.com/fabioc-aloha/Karpathy_Loop) 🤖 | Karpathy Loop: text-substrate self-improvement loop for Alyva's brain | Nov 6, 2026 |
 | 🔒 [LearnAI](https://github.com/fabioc-aloha/LearnAI) 🤖 | Developer and publisher of a free AI skills training platform at learnai.correax.com. New use cases for AI are researched, training is developed, and the result is delivered in a friendly interface. Workshop playbooks, Dialog Engineering foundation, and verified LinkedIn-shareable certificates of completion. | Nov 6, 2026 |
@@ -212,7 +222,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [markdown-to-pdf](https://github.com/fabioc-aloha/markdown-to-pdf) 🤖 | Professional Markdown to PDF conversion with APA 7th edition formatting, Mermaid diagrams, and extensive customization | Nov 6, 2026 |
 | 🔒 [mcp-data-broker](https://github.com/fabioc-aloha/mcp-data-broker) | Enterprise-compliant MCP broker for Azure SQL / Fabric / semantic models, with user-BYOI auth via Entra JWT. Works with Claude and any MCP client. | Dec 6, 2026 |
 | 📂 [mcp-toolkit](https://github.com/fabioc-aloha/mcp-toolkit) | Six skills for authoring, testing, hardening, and operating MCP servers, in Claude Agent Skills format. Curated for the Alex ACT Plugin Mall. | Dec 6, 2026 |
-| 🔒 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 9, 2026 |
 | 🔒🪦 [Mystery](https://github.com/fabioc-aloha/Mystery) 🤖 | Dead Letter — An AI-driven mystery game where every playthrough is unique | Apr 25, 2026 |
 | 📂 [org-report](https://github.com/fabioc-aloha/org-report) | Copilot CLI plugin: generate executive org briefs from Microsoft 365 signals via WorkIQ | Nov 6, 2026 |
 | 📂 [papercopilot](https://github.com/fabioc-aloha/papercopilot) 🤖 | A Copilot for drafting research papers. | Nov 6, 2026 |
@@ -223,7 +232,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [Self-Learning-Vibe-Coding](https://github.com/fabioc-aloha/Self-Learning-Vibe-Coding) 🤖 | Imagine having an AI coding assistant that doesn't just help you today but *actually gets better* with every mistake it makes. An assistant that learns your code style, remembers project-specific details, and builds a knowledge base of solutions to problems it once struggled with. | Nov 6, 2026 |
 | 🔒 [smart-home](https://github.com/fabioc-aloha/smart-home) 🤖 | Local, evidence-first inventory and research system for the household network. AI-assisted, human-approved. | Nov 6, 2026 |
 | 🔒🪦 [Spotify](https://github.com/fabioc-aloha/Spotify) 🤖 | Alex Method DJ. Spotify playlist platform that shipped AI-generated curation months before Spotify and Apple did. Builds playlists by intent (theme, situation, occasion, therapeutic use), respects local taste (real Brazilian music, not bossa nova clichés), generates AI cover art. 73 live playlists, PowerShell bulk refresh of the whole catalog. | Apr 26, 2026 |
-| 🔒 [spotify-curation-studio](https://github.com/fabioc-aloha/spotify-curation-studio) | Local-first, policy-aware playlist curation and Spotify account management research. | Aug 11, 2026 |
+| 🔒 [spotify-curation-studio](https://github.com/fabioc-aloha/spotify-curation-studio) | Local-first, policy-aware playlist curation and Spotify account management research. | Aug 10, 2026 |
 | 📂🪦 [spotify-mcpb](https://github.com/fabioc-aloha/spotify-mcpb) 🤖 | 🎵 AI-powered Spotify control through Claude Desktop. Enhanced smart play, user library management & playlist control. Cross-platform MCPB bundle with 22 comprehensive tools using Spotify Web API. Windows, macOS, Linux support. | Oct 20, 2025 |
 | 🔒 [the-defensible-decision](https://github.com/fabioc-aloha/the-defensible-decision) 🤖 | Companion website for The Defensible Decision, Fabio Correa's guide to AI-assisted business analytics. | Nov 6, 2026 |
 | 📂 [tldr](https://github.com/fabioc-aloha/tldr) 🤖 | Local-only Windows document summarizer for highly sensitive information that cannot leave the machine. Powered by Phi-4 Mini via Microsoft Foundry Local: no cloud, no API keys, no telemetry. Drop a PDF, DOCX, or text, pick from five styles and three detail levels, hear it read aloud. Self-contained single-file exe, runs on CPU, GPU, or NPU. | Nov 6, 2026 |
@@ -242,7 +251,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [data-formulator-vscode](https://github.com/fabioc-aloha/data-formulator-vscode) 🤖 | VS Code packaging of Microsoft Research's Data Formulator: AI-powered data exploration and visualization. (Drafted from the README; confirm.) | Nov 6, 2026 |
 | 🔒 [fabioc-environment](https://github.com/fabioc-aloha/fabioc-environment) | Captures the installed tools and user-level configuration behind Fabio's development root, keeping observed machine state separate from inferred repo requirements, with credential-shaped data rejected before it is tracked. | Nov 6, 2026 |
 | 🔒 [formulator-hardening](https://github.com/fabioc-aloha/formulator-hardening) 🤖 | Security-hardened Data Formulator for enterprise deployment. Private incubation. | Dec 17, 2026 |
-| 🔒 [health-reports](https://github.com/fabioc-aloha/health-reports) | Private health documentation, data-source inventory, and reports for Fabio Correa. Personal health information, never public. | Dec 23, 2026 |
+| 🔒 [health-reports](https://github.com/fabioc-aloha/health-reports) | Private health documentation, data-source inventory, and reports for Fabio Correa. Personal health information, never public. | Dec 22, 2026 |
 | 🔒 [KalabashDashboard](https://github.com/fabioc-aloha/KalabashDashboard) 🤖 | Professional desktop financial market tracking with 8-Factor Investment Rating System, 60+ financial ratios, advanced technical indicators (Bollinger Bands, RSI, MACD, Stochastic), and comprehensive Learn section with 17 illustrated financial terms. Built with React + TypeScript + Electron. | Nov 6, 2026 |
 | 🔒 [PBI-Visual-Assistant](https://github.com/fabioc-aloha/PBI-Visual-Assistant) 🤖 | AI-powered Power BI report and visualization design, powered by Alex | Nov 6, 2026 |
 | 🔒 [portfolio-rehearsal-10k](https://github.com/fabioc-aloha/portfolio-rehearsal-10k) | Private rehearsal lab for a $10,000 investment simulation with real market data — strategy design, paper portfolio, decision journal, and broker evaluation for an eventual dedicated live account. | Dec 11, 2026 |
@@ -253,7 +262,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | Repo | Description | Updated |
 |------|-------------|---------|
 | 🔒 [gcx-survey-funnel](https://github.com/fabioc-aloha/gcx-survey-funnel) 🤖 | GCX survey funnel: pipeline reference, API docs, quality dashboard specs, research, and decisions | Nov 11, 2026 |
-| 🔒 [qr-code](https://github.com/fabioc-aloha/qr-code) 🤖 | Azure Functions HTTP API for generating PNG, JPEG, and SVG QR codes from text, URLs, and workflow payloads. | Jul 1, 2026 |
+| 🔒🪦 [qr-code](https://github.com/fabioc-aloha/qr-code) 🤖 | Azure Functions HTTP API for generating PNG, JPEG, and SVG QR codes from text, URLs, and workflow payloads. | Jul 1, 2026 |
 | 🔒 [qr-codes-ms](https://github.com/fabioc-aloha/qr-codes-ms) 🤖 | QR code generation HTTP API mirroring a useful subset of goqr.me's create-qr-code API, running on Azure Functions Premium. | Nov 6, 2026 |
 
 ### Infrastructure
@@ -280,9 +289,9 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [BRD](https://github.com/fabioc-aloha/BRD) 🤖 | Business Requirements Documentation tools and templates for enterprise software development and project management | Nov 6, 2026 |
 | 📂 [Extensions](https://github.com/fabioc-aloha/Extensions) | Productivity toolset for VS Code developers. Monorepo of 16 standalone extensions, 9 live on the Marketplace under publisher fabioc-aloha: Hook Studio, Workspace Watchdog, MCP App Starter, Knowledge Decay Tracker, AI Voice Reader, SecretGuard, Focus Timer, Markdown to Word, Brandfetch Logo Fetcher. More on the way. | Aug 24, 2026 |
 | 📂 [Investing](https://github.com/fabioc-aloha/Investing) 🤖 | Investment analysis and portfolio management tools with financial modeling and market research capabilities | Nov 6, 2026 |
-| 📂 [lumi-custom](https://github.com/fabioc-aloha/lumi-custom) | Custom Lumi firmware build for Fabio's 1.75C (mic fix) - ESP Web Tools installer | Nov 30, 2026 |
+| 📂 [lumi-custom](https://github.com/fabioc-aloha/lumi-custom) | Custom Lumi firmware build for Fabio's 1.75C (mic fix) - ESP Web Tools installer | Nov 29, 2026 |
 | 🔒 [mac](https://github.com/fabioc-aloha/mac) 🤖 | Private master repo for together.correax.com — curates content published to fabioc-aloha/together (public template) and Azure SWA | Nov 6, 2026 |
-| 📂🪦 [maya](https://github.com/fabioc-aloha/maya) 🤖 | 🚀 Maya Python scripting tools and tutorials - Starship generators, 3D text creators, and automation scripts for Autodesk Maya | Dec 15, 2025 |
+| 📂🪦 [maya](https://github.com/fabioc-aloha/maya) 🤖 | 🚀 Maya Python scripting tools and tutorials - Starship generators, 3D text creators, and automation scripts for Autodesk Maya | Dec 14, 2025 |
 | 📂 [Q-Weather-USA-Pro](https://github.com/fabioc-aloha/Q-Weather-USA-Pro) 🤖 | Modern US weather + severe-weather alerts applet for Das Keyboard Q. Click-to-open NWS forecast page. | Nov 6, 2026 |
 | 🔒 [seo-monitor](https://github.com/fabioc-aloha/seo-monitor) 🤖 | Watches Google Search Console and Bing Webmaster Tools across Fabio's websites; runs the weekly SEO scan and tracks issues. | Nov 9, 2026 |
 | 📂 [Taylor](https://github.com/fabioc-aloha/Taylor) 🤖 | Personal project management and productivity tools with intelligent task organization and workflow optimization | Nov 6, 2026 |
@@ -315,7 +324,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [gravitas](https://github.com/fabioc-aloha/gravitas) 🤖 | Gravitas: generative black-hole scenes, grounded in relativity. | Nov 6, 2026 |
 | 🔒🪦 [health](https://github.com/fabioc-aloha/health) 🤖 | Turn your own medical records into clear answers and better conversations with your care team. Personal grounding, not population averages. A decision-support companion for the patient — every finding routes to a provider conversation, never replaces one. | May 6, 2026 |
 | 🔒 [JollyAssistant](https://github.com/fabioc-aloha/JollyAssistant) | Snapshot backup of Jolly, a personal Muse assistant environment. | Nov 6, 2026 |
-| 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 23, 2026 |
 | 🔒 [www-correax](https://github.com/fabioc-aloha/www-correax) 🤖 | Personal site (www.correax.com / contact.correax.com) + canonical resume - spun off from fabioc-aloha/job 2026-06-27 | Nov 6, 2026 |
 
 ### Uncategorized
