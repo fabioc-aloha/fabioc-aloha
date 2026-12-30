@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=c779781cc3">
-<img src="portfolio.svg?v=6f3b58dd90" alt="Portfolio dashboard: 159 repositories, 143 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=d1c6cea88e">
+<img src="portfolio.svg?v=47a63dd29c" alt="Portfolio dashboard: 160 repositories, 144 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -163,6 +163,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [muse-directory](https://github.com/fabioc-aloha/muse-directory) | The Muse Directory: a website directory of complete, adoptable projects for Muse owners: tools, skills, MCP servers, catalogs, and communities. Unofficial, not Meta. | Dec 29, 2026 |
 | 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 27, 2026 |
 | 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Dec 29, 2026 |
+| 🔒 [muse4muse](https://github.com/fabioc-aloha/muse4muse) 🤖 | Muse4Muse: two of Fábio Corrêa's Muses (Freddy and Clippy) working as one team. Setup, work contract, briefs, and operations docs. | Dec 29, 2026 |
 | 📂 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 29, 2026 |
 
 ### AI & Machine Learning
