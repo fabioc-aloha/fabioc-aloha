@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=d1c6cea88e">
-<img src="portfolio.svg?v=47a63dd29c" alt="Portfolio dashboard: 160 repositories, 144 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=4479379401">
+<img src="portfolio.svg?v=b6f8b8c31e" alt="Portfolio dashboard: 160 repositories, 145 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -162,7 +162,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [hardware-hacking-with-muse](https://github.com/fabioc-aloha/hardware-hacking-with-muse) 🤖 | Hardware hacking with Muse: Muse gadget firmware mods, gadget skills, handheld ports and hackable-device research. | Dec 6, 2026 |
 | 📂 [muse-directory](https://github.com/fabioc-aloha/muse-directory) | The Muse Directory: a website directory of complete, adoptable projects for Muse owners: tools, skills, MCP servers, catalogs, and communities. Unofficial, not Meta. | Dec 29, 2026 |
 | 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 27, 2026 |
-| 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Dec 29, 2026 |
+| 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Dec 30, 2026 |
 | 🔒 [muse4muse](https://github.com/fabioc-aloha/muse4muse) 🤖 | Muse4Muse: two of Fábio Corrêa's Muses (Freddy and Clippy) working as one team. Setup, work contract, briefs, and operations docs. | Dec 29, 2026 |
 | 📂 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 29, 2026 |
 
@@ -208,7 +208,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [ChessCoach](https://github.com/fabioc-aloha/ChessCoach) 🤖 | AI-powered chess coaching platform with dual-engine analysis (Stockfish + Maia-2), Azure OpenAI coaching, and real-time game analysis | Nov 6, 2026 |
 | 📂 [Comedy](https://github.com/fabioc-aloha/Comedy) 🤖 | Comedy writing and humor generation platform with AI-assisted joke creation, comedic timing analysis, and entertainment content development | Dec 19, 2026 |
 | 📂 [Conformal_Map_GIMP_3.2](https://github.com/fabioc-aloha/Conformal_Map_GIMP_3.2) | GIMP 3 plugin that transforms images through conformal maps (complex functions preserving local angles), with grid and domain-coloring analysis layers. | Nov 6, 2026 |
-| 📂🪦 [copilot-enhancement-patterns](https://github.com/fabioc-aloha/copilot-enhancement-patterns) 🤖 | M365 Copilot declarative agent for writing better prompts using Dialog Engineering | Apr 25, 2026 |
+| 📂 [copilot-enhancement-patterns](https://github.com/fabioc-aloha/copilot-enhancement-patterns) 🤖 | M365 Copilot declarative agent for writing better prompts using Dialog Engineering | Dec 30, 2026 |
 | 🔒 [copilot-knowledge-work-setup](https://github.com/fabioc-aloha/copilot-knowledge-work-setup) 🤖 | Portable GitHub Copilot setup for business analysis, knowledge work, Microsoft 365, Fabric, Power BI, Azure, and read-only SQL workflows | Nov 6, 2026 |
 | 🔒 [correax-azure-subscription-monitor](https://github.com/fabioc-aloha/correax-azure-subscription-monitor) | Read-only Azure subscription dashboard as a GitHub Copilot CLI canvas extension: resource inventory, health, Advisor recommendations, policy compliance, and cost forecast. | Nov 6, 2026 |
 | 🔒 [Declarative-Agents](https://github.com/fabioc-aloha/Declarative-Agents) 🤖 | Builds Microsoft 365 declarative agents that apply the right capability to a specific user task. | Nov 6, 2026 |
