@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=4479379401">
-<img src="portfolio.svg?v=b6f8b8c31e" alt="Portfolio dashboard: 160 repositories, 145 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=cd2f440878">
+<img src="portfolio.svg?v=c1a428a025" alt="Portfolio dashboard: 161 repositories, 146 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -163,7 +163,6 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [muse-directory](https://github.com/fabioc-aloha/muse-directory) | The Muse Directory: a website directory of complete, adoptable projects for Muse owners: tools, skills, MCP servers, catalogs, and communities. Unofficial, not Meta. | Dec 29, 2026 |
 | 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 27, 2026 |
 | 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Dec 30, 2026 |
-| 🔒 [muse4muse](https://github.com/fabioc-aloha/muse4muse) 🤖 | Muse4Muse: two of Fábio Corrêa's Muses (Freddy and Clippy) working as one team. Setup, work contract, briefs, and operations docs. | Dec 29, 2026 |
 | 📂 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 29, 2026 |
 
 ### AI & Machine Learning
@@ -257,6 +256,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 🔒 [PBI-Visual-Assistant](https://github.com/fabioc-aloha/PBI-Visual-Assistant) 🤖 | AI-powered Power BI report and visualization design, powered by Alex | Nov 6, 2026 |
 | 🔒 [portfolio-rehearsal-10k](https://github.com/fabioc-aloha/portfolio-rehearsal-10k) | Private rehearsal lab for a $10,000 investment simulation with real market data — strategy design, paper portfolio, decision journal, and broker evaluation for an eventual dedicated live account. | Dec 11, 2026 |
 | 🔒 [psychometric-research](https://github.com/fabioc-aloha/psychometric-research) 🤖 | Mapping the multidimensional structure of political ideology: a cross-national factor-analytic study using EFA, CFA, IRT, Bayesian factor models, and NOMINATE across WVS, ESS, ANES, CHES, Manifesto, Voteview, BES, and ParlGov. | Nov 6, 2026 |
+| 🔒 [qualtrics-sync-factory](https://github.com/fabioc-aloha/qualtrics-sync-factory) | Qualtrics to Fabric sync factory: watermark-driven per-survey sync into a Microsoft Fabric warehouse, implementing Data Dictionary Standard 1.0 | Dec 31, 2026 |
 
 ### APIs & Services
 
@@ -333,6 +333,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 |------|-------------|---------|
 | 🔒 [Alex_Finch_ACT](https://github.com/fabioc-aloha/Alex_Finch_ACT) | An outside agent's independent reading of the Alex ACT constellation, recorded as a review artifact. | Nov 6, 2026 |
 | 🔒 [AlexFleetPortfolio](https://github.com/fabioc-aloha/AlexFleetPortfolio) 🤖 | Build engine for Fabio's GitHub profile: a deterministic pipeline that fetches 150+ repositories, classifies them by their topics, clusters themes, and publishes a self-updating dashboard to a lean profile repo. No model in the loop. | Nov 11, 2026 |
+| 🔒 [brigade-works](https://github.com/fabioc-aloha/brigade-works) 🤖 | Brigade Works: one primary Muse and a crew of executor Muses working as one team. Setup, work contracts, briefs, and operations docs. | Dec 31, 2026 |
 | 🔒 [correax-azure-management](https://github.com/fabioc-aloha/correax-azure-management) 🤖 | CorreaX Azure asset and application repository management | Nov 6, 2026 |
 | 🔒 [CorreaX360](https://github.com/fabioc-aloha/CorreaX360) 🤖 | Independent adaptation of S360 patterns for a different Azure tenant/subscription | Nov 6, 2026 |
 | 🔒 [DBA710](https://github.com/fabioc-aloha/DBA710) 🤖 | DBA710 - Business Statistics and Research Methods | Nov 6, 2026 |
