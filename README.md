@@ -4,8 +4,8 @@
 <!-- PORTFOLIO:START -->
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=cd2f440878">
-<img src="portfolio.svg?v=c1a428a025" alt="Portfolio dashboard: 161 repositories, 146 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
+<source media="(prefers-color-scheme: dark)" srcset="portfolio-dark.svg?v=14b6281c11">
+<img src="portfolio.svg?v=06c0129fb9" alt="Portfolio dashboard: 161 repositories, 146 active in the last 180 days, 12 flagships, top themes Cloud & Azure, AI & Copilot, Developer Tools." width="900"/>
 </picture>
 </p>
 
@@ -162,7 +162,7 @@ Hand-authored synthesis of fleet themes, capabilities, and overall agent composi
 | 📂 [hardware-hacking-with-muse](https://github.com/fabioc-aloha/hardware-hacking-with-muse) 🤖 | Hardware hacking with Muse: Muse gadget firmware mods, gadget skills, handheld ports and hackable-device research. | Dec 6, 2026 |
 | 📂 [muse-directory](https://github.com/fabioc-aloha/muse-directory) | The Muse Directory: a website directory of complete, adoptable projects for Muse owners: tools, skills, MCP servers, catalogs, and communities. Unofficial, not Meta. | Dec 29, 2026 |
 | 📂 [muse-gadget-mods](https://github.com/fabioc-aloha/muse-gadget-mods) 🤖 | Open-source firmware for the Waveshare ESP32-S3 Touch AMOLED 1.75C Muse Gadget: voice-assistant editions with a pocket-watch face, WebAssembly game cartridges, and Freddy's Arcade, a native retro-arcade firmware with Snow Globe, GYRE, Genius (Simon) and Freddy Slots. | Dec 27, 2026 |
-| 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Dec 30, 2026 |
+| 📂 [muse-toolbox](https://github.com/fabioc-aloha/muse-toolbox) | A community hub for Muse maintenance rituals, custom connectors, skills, and patterns. Spec-first: your Muse builds its own instance, phase by phase, under your approval. | Jan 1, 2027 |
 | 📂 [museville](https://github.com/fabioc-aloha/museville) 🤖 | Museville — a Muse-powered town simulation game (10 AI residents, 15 days), a Muse version of Emergence World | Dec 29, 2026 |
 
 ### AI & Machine Learning
